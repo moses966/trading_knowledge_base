@@ -1,12 +1,6 @@
-/* Shared reading styles. Use Material's theme variables for both palettes. */
-.md-typeset .manual-intro {
-  margin: 1.2em 0 1.8em;
-  padding: 1em 1.3em;
-  border-inline-start: 0.22rem solid var(--md-accent-fg-color);
-  background-color: var(--md-code-bg-color);
-  border-radius: 0.2rem;
-}
-.md-typeset .manual-intro > :first-child { margin-top: 0; }
-.md-typeset .manual-intro > :last-child { margin-bottom: 0; }
-.md-typeset img { max-width: 100%; height: auto; }
-/* Do not override Draw.io viewer colors, controls or lightbox styles. */
+title: Trading Models
+
+nav:
+  - ldm.md
+  - indecision-setups.md
+  - ...

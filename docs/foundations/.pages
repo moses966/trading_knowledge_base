@@ -1,6 +1,12 @@
 title: Foundations
-sort_type: natural
 
 nav:
+  - candlestick-anatomy.md
+  - market-structure.md
+  - structural-events.md
+  - candlestick-patterns.md
+  - inside-bar.md
+  - engulfing-bar.md
+  - wick-patterns.md
   - example-topic.md
   - ...

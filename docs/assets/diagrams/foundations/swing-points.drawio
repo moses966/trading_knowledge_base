@@ -1,0 +1,90 @@
+<mxfile host="65bd71144e">
+    <diagram name="Swing High" id="hJPRzpOymrOEorjZfgZi">
+        <mxGraphModel dx="538" dy="221" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="580" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="2" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;fontStyle=1;" value="Three-candle swing high" vertex="1">
+                    <mxGeometry height="32" width="500" x="20" y="12" as="geometry"/>
+                </mxCell>
+                <mxCell id="3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#16875B;strokeColor=#16875B;" value="" vertex="1">
+                    <mxGeometry height="130" width="4" x="83" y="137" as="geometry"/>
+                </mxCell>
+                <mxCell id="4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#16875B;strokeColor=#16875B;" value="" vertex="1">
+                    <mxGeometry height="71" width="50" x="60" y="167" as="geometry"/>
+                </mxCell>
+                <mxCell id="5" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=13;fontStyle=0;" value="Candle 1" vertex="1">
+                    <mxGeometry height="24" width="100" x="35" y="315" as="geometry"/>
+                </mxCell>
+                <mxCell id="6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#16875B;strokeColor=#16875B;" value="" vertex="1">
+                    <mxGeometry height="129" width="4" x="258" y="65" as="geometry"/>
+                </mxCell>
+                <mxCell id="7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#16875B;strokeColor=#16875B;" value="" vertex="1">
+                    <mxGeometry height="62" width="50" x="235" y="105" as="geometry"/>
+                </mxCell>
+                <mxCell id="8" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=13;fontStyle=0;" value="Candle 2" vertex="1">
+                    <mxGeometry height="24" width="100" x="210" y="315" as="geometry"/>
+                </mxCell>
+                <mxCell id="9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#D63D4D;strokeColor=#D63D4D;" value="" vertex="1">
+                    <mxGeometry height="156" width="4" x="433" y="92" as="geometry"/>
+                </mxCell>
+                <mxCell id="10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#D63D4D;strokeColor=#D63D4D;" value="" vertex="1">
+                    <mxGeometry height="94" width="50" x="410" y="127" as="geometry"/>
+                </mxCell>
+                <mxCell id="11" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=13;fontStyle=0;" value="Candle 3" vertex="1">
+                    <mxGeometry height="24" width="100" x="385" y="315" as="geometry"/>
+                </mxCell>
+                <mxCell id="12" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E39C21;strokeColor=#E39C21;" value="" vertex="1">
+                    <mxGeometry height="3" width="205" x="260" y="65" as="geometry"/>
+                </mxCell>
+                <mxCell id="13" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=14;fontStyle=1;" value="Swing high" vertex="1">
+                    <mxGeometry height="25" width="118" x="465" y="53" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+    <diagram name="Swing Low" id="Ax9a9n5IIhIc3NPzmJ11">
+        <mxGraphModel dx="897" dy="368" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="580" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="2" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=16;fontStyle=1;" value="Three-candle swing low" vertex="1">
+                    <mxGeometry height="32" width="500" x="20" y="12" as="geometry"/>
+                </mxCell>
+                <mxCell id="3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#D63D4D;strokeColor=#D63D4D;" value="" vertex="1">
+                    <mxGeometry height="131" width="4" x="83" y="73" as="geometry"/>
+                </mxCell>
+                <mxCell id="4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#D63D4D;strokeColor=#D63D4D;" value="" vertex="1">
+                    <mxGeometry height="76" width="50" x="60" y="98" as="geometry"/>
+                </mxCell>
+                <mxCell id="5" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=13;fontStyle=0;" value="Candle 1" vertex="1">
+                    <mxGeometry height="24" width="100" x="35" y="315" as="geometry"/>
+                </mxCell>
+                <mxCell id="6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#D63D4D;strokeColor=#D63D4D;" value="" vertex="1">
+                    <mxGeometry height="137" width="4" x="258" y="150" as="geometry"/>
+                </mxCell>
+                <mxCell id="7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#D63D4D;strokeColor=#D63D4D;" value="" vertex="1">
+                    <mxGeometry height="62" width="50" x="235" y="176" as="geometry"/>
+                </mxCell>
+                <mxCell id="8" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=13;fontStyle=0;" value="Candle 2" vertex="1">
+                    <mxGeometry height="24" width="100" x="210" y="315" as="geometry"/>
+                </mxCell>
+                <mxCell id="9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#16875B;strokeColor=#16875B;" value="" vertex="1">
+                    <mxGeometry height="156" width="4" x="433" y="105" as="geometry"/>
+                </mxCell>
+                <mxCell id="10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#16875B;strokeColor=#16875B;" value="" vertex="1">
+                    <mxGeometry height="88" width="50" x="410" y="137" as="geometry"/>
+                </mxCell>
+                <mxCell id="11" parent="1" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=13;fontStyle=0;" value="Candle 3" vertex="1">
+                    <mxGeometry height="24" width="100" x="385" y="315" as="geometry"/>
+                </mxCell>
+                <mxCell id="12" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#E39C21;strokeColor=#E39C21;" value="" vertex="1">
+                    <mxGeometry height="3" width="205" x="260" y="287" as="geometry"/>
+                </mxCell>
+                <mxCell id="13" parent="1" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=14;fontStyle=1;" value="Swing low" vertex="1">
+                    <mxGeometry height="25" width="118" x="465" y="275" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>

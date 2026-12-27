@@ -11,7 +11,7 @@ This section introduces a trading concept and illustrates it using a custom diag
 
 ## Illustration
 
-![Example-1](../assets/diagrams/example.drawio)
+![Example-1](../assets/diagrams/market-structure/example.drawio)
 
 ## Key Principles
 
