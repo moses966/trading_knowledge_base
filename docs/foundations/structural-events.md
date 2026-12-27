@@ -9,14 +9,11 @@ title: Structural Events and State of Delivery
 
 ## State of Delivery (SOD)
 
-In the source notes, SOD is the price level maintaining the current delivery state. One definition specifies the lower of the second candle’s open and close for a swing low.
-
-!!! warning "Definition requiring clarification"
-    The next sentence also says “swing low” but describes the higher open/close. It may refer to a swing high; confirm the intended definition and how the level becomes valid.
+SOD is the price level maintaining the current delivery state. It only exists where there's a confirmed swing low/high. For a swing high, SOD is the highest open/close among the three candles. For a swing high, SOD is the lowest open/close among the three candles.
 
 ## Change in State of Delivery (CISD)
 
-The notes describe CISD as a break of a swing high opening price or swing low closing price with displacement, and require an FVG for validity.
+CISD is a break of SOD. It requires an FVG
 
 ## Break of Structure (BOS)
 
