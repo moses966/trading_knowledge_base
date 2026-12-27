@@ -22,7 +22,7 @@ theme:
 
   features:
     - navigation.sections
-    - navigation.expand
+    - navigation.indexes
     - navigation.top
     - search.suggest
     - search.highlight
@@ -30,27 +30,21 @@ theme:
 
 plugins:
   - search
+  - awesome-pages
 
   - drawio:
       darkmode: true
       lightbox: true
 
-nav:
-  - Home: index.md
 
-  - Chapters:
-      - Chapter 01: chapters/chapter-01.md
-      - Chapter 02: chapters/chapter-02.md
-      - Chapter 03: chapters/chapter-03.md
-      - Chapter 04: chapters/chapter-04.md
-      - Chapter 05: chapters/chapter-05.md
-      - Chapter 06: chapters/chapter-06.md
-      - Chapter 07: chapters/chapter-07.md
-      - Chapter 08: chapters/chapter-08.md
-      - Chapter 09: chapters/chapter-09.md
-      - Chapter 10: chapters/chapter-10.md
-      - Chapter 11: chapters/chapter-11.md
-      - Chapter 12: chapters/chapter-12.md
-      - Chapter 13: chapters/chapter-13.md
-      - Chapter 14: chapters/chapter-14.md
-      - Chapter 15: chapters/chapter-15.md
+# Navigation is discovered from docs/ and customized by local .pages files.
+# No fixed chapter list is required.
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - pymdownx.details
+  - pymdownx.superfences
+
+extra_css:
+  - stylesheets/trading-manual.css

@@ -33,3 +33,8 @@ typing_extensions==4.16.0
 tzdata==2026.6
 urllib3==2.8.1
 watchdog==7.1.1
+
+mkdocs-awesome-pages-plugin==2.10.1
+natsort==8.4.0
+wcmatch==13.0.2
+bracex==3.4
