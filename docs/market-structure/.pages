@@ -2,5 +2,7 @@ title: Market Structure
 
 nav:
   - introduction.md
+  - range.md
+  - breakout.md
   - structural-events.md
   - ...
