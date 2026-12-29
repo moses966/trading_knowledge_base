@@ -1,5 +1,5 @@
 ---
-title: Structural Repricing Zones and PD Arrays
+title: Introduction
 ---
 
 # Structural Repricing Zones and PD Arrays
@@ -35,7 +35,7 @@ For FVGs, NWOG, NDOG and OB, the source marks three points of a rectangle. It gi
 
 Clarify whether all these arrays are a subset of SRZs or distinct concepts; define the rectangle boundaries separately for each type. The acronym expansions above are conventional labels; confirm they align with your usage.
 
-See [Structural Events](../foundations/structural-events.md) and [Mitigation](mitigation.md).
+See [Structural Events](../market-analysis/mitigation.md).
 
 ## Source notes
 

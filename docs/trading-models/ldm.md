@@ -16,10 +16,11 @@ LDM is a proposed market framework for describing price discovery and delivery b
 | Component | Role in the framework |
 | --- | --- |
 | [Timeframe hierarchy](../market-analysis/timeframe-hierarchy.md) | Establish macro context, tactical bias and intraday context. |
-| [Market structure](../foundations/market-structure.md) | Describe swing sequences and directional structure. |
-| [Structural events](../foundations/structural-events.md) | Differentiate BOS, MSS and CISD. |
+| [Market structure](../market-structure/introduction.md) | Describe swing sequences and directional structure. |
+| [Structural events](../market-structure/structural-events.md) | Differentiate BOS, MSS and CISD. |
+| [Repricing zones and arrays](../repricing-zones/introduction.md) | Organize structural zones, gaps and blocks. |
 | [Indecision patterns](../foundations/candlestick-patterns.md) | Classify the candle formations and their POIs. |
-| [Repricing zones and arrays](../market-analysis/repricing-zones.md) | Organize structural zones, gaps and blocks. |
+
 | [Mitigation](../market-analysis/mitigation.md) | Describe the return to a marked area. |
 | [Setup research](indecision-setups.md) | Develop the reversal and continuation variants. |
 | [Execution framework](../execution/ldm-execution.md) | Consolidate entry-timeframe observations and criteria. |

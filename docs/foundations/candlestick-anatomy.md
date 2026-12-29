@@ -27,7 +27,7 @@ The body midpoint (CE in the pattern sketches when referring to the mother candl
 
 ## Related topics
 
-- [Swing points and structure](market-structure.md)
+- [Swing points and structure](../market-structure/introduction.md)
 - [Candlestick patterns](candlestick-patterns.md)
 
 ## Source notes

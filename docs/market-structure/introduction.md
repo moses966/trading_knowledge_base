@@ -1,5 +1,5 @@
 ---
-title: Market Structure
+title: Introduction
 ---
 
 # Market Structure
@@ -13,7 +13,7 @@ Market structure describes price movement through the sequence of confirmed swin
 
 A swing high is a three-candle formation where the middle candle has a higher high than both adjacent candles.
 
-![Swing High](../assets/diagrams/foundations/swing-points.drawio)
+![Swing High](../assets/diagrams/market-structure/swing-points.drawio)
 
 *Figure: The middle candle’s high exceeds both adjacent highs.*
 
@@ -21,7 +21,7 @@ A swing high is a three-candle formation where the middle candle has a higher hi
 
 A swing low is a three-candle formation where the middle candle has a lower low than both adjacent candles.
 
-![Swing Low](../assets/diagrams/foundations/swing-points.drawio)
+![Swing Low](../assets/diagrams/market-structure/swing-points.drawio)
 
 *Figure: The middle candle’s low is below both adjacent lows.*
 

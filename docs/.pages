@@ -1,6 +1,8 @@
 nav:
   - index.md
   - foundations
+  - market-structure
+  - repricing-zones
   - market-analysis
   - trading-models
   - execution

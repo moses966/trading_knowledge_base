@@ -2,11 +2,9 @@ title: Foundations
 
 nav:
   - candlestick-anatomy.md
-  - market-structure.md
-  - structural-events.md
   - candlestick-patterns.md
   - inside-bar.md
   - engulfing-bar.md
-  - wick-patterns.md
-  - example-topic.md
+  - pin-bar.md
+  - spinning-bar.md
   - ...

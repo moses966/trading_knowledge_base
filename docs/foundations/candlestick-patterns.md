@@ -11,9 +11,10 @@ The model uses a custom pattern taxonomy to identify potential points of interes
 
 ## Pattern families
 
-- [Inside bar](inside-bar.md): A–F, plus a provisional G.
-- [Engulfing bar](engulfing-bar.md): A–E.
-- [Spinning top / bottom and pin bar](wick-patterns.md): A in each family.
+- [Inside bar](inside-bar.md).
+- [Engulfing bar](engulfing-bar.md).
+- [Pin Bar](pin-bar.md).
+- [Spinning Top/Bottom](spinning-bar.md).
 
 ## Shared marking considerations
 
@@ -21,7 +22,7 @@ The sketches distinguish the mother candle, child candle, body CE, potential SOD
 
 Each subtype needs a precise OHLC definition, bullish/bearish variant, POI locations, confirmation criteria and exceptions. These will be recorded in its family page and illustrated using editable Draw.io pages.
 
-See [Candlestick Anatomy](candlestick-anatomy.md) and [Repricing Zones](../market-analysis/repricing-zones.md).
+See [Candlestick Anatomy](candlestick-anatomy.md) and [Repricing Zones](../repricing-zones/introduction.md).
 
 ## Source notes
 
