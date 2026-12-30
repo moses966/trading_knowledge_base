@@ -46,6 +46,29 @@ The last kiss is expected at the FVG rather than necessarily at the original bro
 
 ![Bearish FVG Breakout](../assets/diagrams/market-structure/breakout.drawio)
 
+### 3. Liquidity-sweep breakout
+
+A liquidity-sweep breakout occurs when the initial candle sweeps an established range boundary but closes on the original side of it. Following a short-term consolidation, a subsequent candle closes beyond the swept boundary and qualifies the breakout.
+
+The breakout is not restricted to the immediately subsequent candle; the consolidation may involve additional candles. The two illustrations show the immediate subsequent-candle formations, and no fixed consolidation duration is defined.
+
+#### Sequence
+
+1. Identify the relevant swing high or swing low defining the range boundary.
+2. The first candle sweeps the boundary without establishing a breakout by candle closure.
+3. Price consolidates briefly, and a subsequent candle closes beyond the boundary.
+4. Identify the qualifying array or candlestick formation at the breakout area.
+5. Transfer focus from the original broken line to that formation as the new POI.
+
+The old breakout line ceases to be the reference for the last kiss in this variation. For example, a swept swing high is not retained as the new support reference merely because a subsequent candle breaks it. The associated order block or engulfing candlestick formation takes precedence over the original swing level.
+
+![Liquidity Sweep Breakout](../assets/diagrams/market-structure/breakout.drawio)
+
+The illustrations show an order block and an engulfing formation as the new POI. The engulfing example marks the first candle's range, as shown in the supplied sketch. Each array or formation is assessed using its own LDM criteria. The bearish counterpart follows the mirrored principle: a sweep of support, a subsequent close below support, and a new qualifying POI.
+
+!!! important
+    The initial sweep alone does not qualify as a breakout. The subsequent candle closure establishes it. The change in POI is the defining distinction of this type.
+
 ## Last kiss
 
 The last kiss is the anticipated post-breakout retracement to the relevant area of interest before price potentially continues in the direction of the breakout. The return is also described as a retest.
