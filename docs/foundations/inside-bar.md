@@ -49,7 +49,7 @@ The illustrated bearish formation consists of a child candle whose body remains 
 
 ### POI marking
 
-Both the child candle high and child candle low are marked as POIs, including the swept lower extreme.
+> Both the child candle high and child candle low are marked as POIs, including the swept lower extreme.
 
 ## 3. Swept-extreme formation
 
@@ -61,32 +61,24 @@ The child candle reverses the body direction of the mother candle in the illustr
 
 - The child low sweeps the mother low.
 - The child high remains within the mother range.
-- The POI zone extends from the child open to the child high.
+- The POI zone extends from the child open to the mother high.
 
 ### Bearish formation
 
 - The child high sweeps the mother high.
 - The child low remains within the mother range.
-- The POI zone extends from the child low to the child open.
+- The POI zone extends from the mother low to the child open.
 
 ### POI marking
 
-The entire rectangle is marked using its two boundaries and its CE.
+> The entire rectangle is marked using its two boundaries and its CE.
 
 | Level | Bullish formation | Bearish formation |
 | --- | --- | --- |
-| Upper POI | Child high | Child open |
+| Upper POI | Mother high | Child open |
 | Middle POI | CE (50%) | CE (50%) |
-| Lower POI | Child open | Child low |
+| Lower POI | Child open | Mother low |
 
-## POI selection summary
-
-| Formation | POIs |
-| --- | --- |
-| Full containment | Child high and low — ultimate POIs |
-| Lower high, lower low | Child high and low |
-| Bullish swept extreme | Child high, zone CE and child open |
-| Bearish swept extreme | Child open, zone CE and child low |
 
 ## Classification workflow
 
@@ -95,9 +87,6 @@ The entire rectangle is marked using its two boundaries and its CE.
 3. Identify any swept extreme and the relationship between the mother and child candle directions.
 4. Match the arrangement to one of the documented formations.
 5. Mark the appropriate POIs according to that formation.
-
-!!! note "Do not interchange POI rules"
-    A sweep of the mother candle's extreme does not establish the same POI construction in every formation. The lower-high/lower-low variation uses both child extremes, whereas the illustrated opposite-direction swept-extreme formation uses the child open and unswept extreme as zone boundaries.
 
 ## Application in mitigation
 
