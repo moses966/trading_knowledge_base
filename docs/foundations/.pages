@@ -7,4 +7,5 @@ nav:
   - engulfing-bar.md
   - pin-bar.md
   - spinning-bar.md
+  - pattern-invalidation.md
   - ...

@@ -128,6 +128,35 @@ Candle 2 engulfs C1's body and extends its upper wick above C1's high, but its c
 !!! important "Use C1's close"
     This variant explicitly uses the first candle's close as the lower boundary. The midpoint belongs to the zone extending from C1's high to C1's close, not to the full candle range.
 
+## Type E — Engulfing with FVG
+
+An engulfing formation may produce a Fair Value Gap (FVG) when the second candle engulfs the first candle's body and the third candle confirms the gap between the first and third candles.
+
+In this variant, the **FVG itself becomes the POI zone**, rather than a rectangle constructed from the engulfing candle's body or the first candle's full range.
+
+![Type E](../assets/diagrams/foundations/engulfing-bar.drawio)
+
+### Identification
+
+- Candle 2 is the engulfing candle.
+- For a bullish formation, Candle 3's low is above Candle 1's high.
+- For a bearish formation, Candle 3's high is below Candle 1's low.
+- A sweep of Candle 1's low (bullish) or high (bearish) by Candle 2 is optional.
+
+### POI construction
+
+| Level | Bullish | Bearish |
+| --- | --- | --- |
+| Upper POI | Candle 3 low | Candle 1 low |
+| CE (50%) | FVG midpoint | FVG midpoint |
+| Lower POI | Candle 1 high | Candle 3 high |
+
+!!! important "Sweep or no sweep"
+    The presence or absence of a sweep of Candle 1's opposite extreme does not determine the validity of this variant. The FVG must still satisfy the existing LDM FVG checkmark and considerations.
+
+    Measure the FVG against each portion of Candle 2's body that extends beyond its boundaries. The FVG must be larger than each of those two portions individually. Apply the existing FVG rules for partial mitigation and opening gaps where relevant.
+
+
 ## Classification at a glance
 
 | Type | C2 relative to C1, as illustrated | Reference for CE |
